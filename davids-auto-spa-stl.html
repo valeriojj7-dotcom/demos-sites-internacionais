@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David's Auto Spa STL — Ceramic Coating &amp; Detailing, St. Louis | 5.0★ · 178 Google Reviews</title><meta name="description" content="Unofficial concept demo for David's Auto Spa STL. Mobile ceramic coating, paint correction and premium detailing in St. Louis. Call (314) 443-3109.">
+<style>
+:root{--ink:#0d1117;--ink2:#161d28;--paper:#f6f2ea;--cream:#fffdf8;--acc:#c0392b;--acc2:#e74c3c;--mut:#5c665e;--line:#e7e0d0;--r:22px;--sh:0 30px 70px rgba(10,15,12,.18)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin:auto}h1,h2,h3{line-height:1.05;letter-spacing:-.025em;font-weight:800}
+h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--acc)}
+.eyebrow::before{content:"";width:36px;height:3px;background:var(--acc2);border-radius:9px}
+.lead{color:var(--mut);font-size:1.08rem;max-width:640px;margin-top:.9rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:1rem 1.7rem;border-radius:999px;font-weight:800;font-size:1rem;transition:.25s;border:2px solid transparent;cursor:pointer}
+.btn-a{background:linear-gradient(135deg,var(--acc2),var(--acc));color:#fff;box-shadow:0 16px 34px rgba(0,0,0,.28)}
+.btn-a:hover{transform:translateY(-2px)}
+.btn-g{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-g:hover{background:rgba(255,255,255,.16)}
+section{padding:clamp(4rem,9vw,7rem) 0}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.ribbon{background:#0b0f0c;color:#cfd6cf;text-align:center;font-size:.78rem;padding:.45rem 1rem;letter-spacing:.04em}
+.ribbon b{color:var(--acc2)}
+header{position:sticky;top:0;z-index:60;background:rgba(255,253,248,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.75rem}
+.logo-mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(145deg,var(--ink),var(--ink2));color:var(--acc2);display:grid;place-items:center;font-size:1.35rem;font-weight:900;flex:none;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.logo b{font-size:1.12rem;display:block;line-height:1.1}
+.logo span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:800}
+.nav-links{display:flex;gap:1.7rem;font-weight:700;font-size:.95rem}
+.nav-links a{opacity:.82}.nav-links a:hover{opacity:1;color:var(--acc)}
+.nav-cta{display:flex;align-items:center;gap:.9rem}
+.nav-phone{font-weight:800;white-space:nowrap}
+.nav-phone small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.nav .btn{padding:.7rem 1.3rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.4rem}
+.burger span{display:block;width:26px;height:3px;background:var(--ink);border-radius:9px;margin:5px 0}
+.hero{background:radial-gradient(900px 520px at 85% -10%,var(--acc2)44,transparent 60%),linear-gradient(160deg,var(--ink),var(--ink2) 65%);color:#fff;padding:clamp(3.2rem,7vw,5.5rem) 0 clamp(4rem,8vw,6rem);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:.55rem;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);padding:.45rem 1rem;border-radius:999px;font-size:.85rem;font-weight:700}
+.stars{color:#ffc53d;letter-spacing:.12em}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:1.3rem 0 1.1rem}
+.hero h1 em{font-style:normal;color:var(--acc2)}
+.hero p.sub{color:#d3d9d2;font-size:1.14rem;max-width:560px}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin:2rem 0 1.6rem}
+.hero-checks{display:flex;gap:1.4rem;flex-wrap:wrap;color:#e2e7e0;font-size:.92rem;font-weight:700;list-style:none}
+.hero-checks li{display:flex;gap:.45rem}.hero-checks li::before{content:"✓";color:var(--acc2);font-weight:900}
+.hero-media{position:relative}
+.hero-media .main{border-radius:28px;overflow:hidden;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.18)}
+.hero-media .main img{width:100%;height:520px;object-fit:cover}
+.illus{position:absolute;left:14px;top:14px;background:rgba(10,14,11,.82);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px;z-index:2}
+.float-card{position:absolute;background:rgba(255,253,248,.97);color:var(--ink);border-radius:18px;padding:1rem 1.2rem;box-shadow:var(--sh);display:flex;gap:.85rem;align-items:center}
+.float-card .big{font-size:1.9rem;font-weight:900;line-height:1}
+.float-card small{color:var(--mut);font-weight:700;line-height:1.35;display:block}
+.fc-rating{left:-28px;bottom:34px}
+.trust{background:var(--paper);border-bottom:1px solid var(--line);padding:1.6rem 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.trust b{font-size:clamp(1.5rem,3vw,2.1rem);display:block}.trust b i{font-style:normal;color:var(--acc)}
+.trust span{color:var(--mut);font-size:.88rem;font-weight:700}
+.badges{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-top:1.3rem}
+.badges span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.82rem;font-weight:800;color:#3d4650}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.svc .ph{height:200px;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.svc:hover .ph img{transform:scale(1.06)}
+.svc .bd{padding:1.5rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.svc h3{font-size:1.28rem}.svc p{color:var(--mut);font-size:.97rem;flex:1}
+.svc .from{font-weight:900;color:var(--acc)}.svc .from small{color:var(--mut);font-weight:700}
+.svc a.more{font-weight:800}.svc a.more:hover{color:var(--acc)}
+.svc.plain{background:linear-gradient(160deg,var(--ink),var(--ink2));color:#fff;border:0}
+.svc.plain p{color:#d3d9d2}.svc.plain .ico{font-size:2rem}.svc.plain a.more{color:var(--acc2)}
+.owner{background:var(--paper)}
+.owner-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.owner-photo{position:relative}
+.owner-photo img{border-radius:28px;width:100%;height:540px;object-fit:cover;box-shadow:var(--sh)}
+.owner-photo figcaption{position:absolute;left:18px;bottom:18px;background:rgba(10,14,11,.88);color:#fff;border-radius:14px;padding:.8rem 1.1rem}
+.owner-photo figcaption b{display:block}.owner-photo figcaption span{font-size:.85rem;color:#d3d9d2}
+.owner-copy p{color:var(--mut);margin-top:1rem;font-size:1.05rem}.owner-copy p b{color:var(--ink)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.8rem}
+.rule{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.15rem 1.25rem}
+.rule b{display:block;margin-bottom:.35rem}.rule p{margin:0;font-size:.93rem}
+.price-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.price-card{background:var(--ink);color:#fff;border-radius:28px;padding:clamp(1.6rem,3.5vw,2.4rem);box-shadow:var(--sh)}
+.price-card h3{font-size:1.4rem;margin-bottom:.4rem}
+.price-card>p{color:#d3d9d2;font-size:.95rem;margin-bottom:1.4rem}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.85rem 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.price-row:last-of-type{border-bottom:0}
+.price-row span{font-weight:700}.price-row small{display:block;color:#a9b4a8;font-weight:600;font-size:.82rem}
+.price-row b{font-size:1.15rem;color:var(--acc2);white-space:nowrap}
+.price-note{margin-top:1.2rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:.9rem 1.1rem;font-size:.92rem;color:#e8ece4}
+.warranty{display:grid;gap:1rem}
+.warr{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.4rem 1.5rem;display:flex;gap:1.1rem}
+.warr .n{font-size:2rem;font-weight:900;color:var(--acc);line-height:1;flex:none}
+.warr h3{font-size:1.12rem;margin-bottom:.3rem}.warr p{color:var(--mut);font-size:.95rem}
+.fine{color:var(--mut);font-size:.82rem;margin-top:1rem}
+.process{background:linear-gradient(160deg,var(--ink),var(--ink2));color:#fff}
+.process .lead{color:#d3d9d2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;margin-top:2.6rem}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:1.6rem}
+.step .num{font-size:.85rem;font-weight:900;letter-spacing:.2em;color:var(--acc2)}
+.step h3{margin:.7rem 0 .5rem;font-size:1.18rem}.step p{color:#d3d9d2;font-size:.95rem}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.7rem;display:flex;flex-direction:column;gap:1rem;transition:.3s}
+.rev:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.rev blockquote{color:#333d38;font-size:1rem;flex:1}
+.rev figcaption{display:flex;align-items:center;gap:.8rem}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(140deg,var(--acc2),var(--acc));color:#fff;font-weight:900;display:grid;place-items:center;flex:none}
+.rev figcaption b{display:block;line-height:1.2}.rev figcaption span{color:var(--mut);font-size:.85rem}
+.rev .src{margin-left:auto;font-size:.75rem;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.gallery{background:var(--paper)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.gal-grid figure{border-radius:20px;overflow:hidden;position:relative;height:260px}
+.gal-grid figure:first-child{grid-column:span 2}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gal-grid figure:hover img{transform:scale(1.06)}
+.gal-grid figcaption{position:absolute;inset:auto 0 0;padding:2rem 1.1rem .9rem;background:linear-gradient(transparent,rgba(10,14,11,.85));color:#fff;font-weight:800;font-size:.92rem}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.chips span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1.15rem;font-weight:800;font-size:.93rem}
+.chips span.home{background:var(--ink);color:#fff;border-color:var(--ink)}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:.8rem;overflow:hidden}
+.faq summary{cursor:pointer;font-weight:800;padding:1.1rem 1.3rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.4rem;color:var(--acc);font-weight:900}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 1.3rem 1.2rem;color:var(--mut)}
+.contact{background:radial-gradient(800px 460px at 10% 0%,var(--acc2)40,transparent 60%),linear-gradient(160deg,var(--ink),var(--ink2));color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.contact .lead{color:#d3d9d2}
+.contact-list{list-style:none;margin-top:1.8rem;display:grid;gap:1rem;font-size:1.02rem}
+.contact-list li{display:flex;gap:.8rem}.contact-list b{color:var(--acc2)}
+.form-card{background:var(--cream);color:var(--ink);border-radius:26px;padding:clamp(1.6rem,3.5vw,2.3rem);box-shadow:var(--sh)}
+.form-card h3{font-size:1.45rem;margin-bottom:.4rem}
+.form-card>p{color:var(--mut);font-size:.95rem;margin-bottom:1.3rem}
+.field{margin-bottom:1rem}.field label{font-weight:800;font-size:.88rem;display:block;margin-bottom:.4rem}
+.field input,.field select,.field textarea{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:13px;font:inherit;background:#fff;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--acc2)}
+.form-card .btn{width:100%}
+.form-note{font-size:.82rem;color:var(--mut);text-align:center;margin-top:.8rem}
+footer{background:#0b0f0c;color:#aeb8ab;padding:3rem 0 6.5rem;font-size:.93rem}
+.foot-grid{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer b{color:#fff}footer a:hover{color:var(--acc2)}
+.demo-note{margin-top:2rem;border-top:1px solid rgba(255,255,255,.12);padding-top:1.4rem;font-size:.82rem;color:#7e8a7c}
+.callbar{display:none;position:fixed;inset:auto 12px 12px;z-index:70;gap:.6rem}
+.callbar a{flex:1;text-align:center;padding:1rem;border-radius:16px;font-weight:900;box-shadow:var(--sh)}
+.callbar .call{background:linear-gradient(135deg,var(--acc2),var(--acc));color:#fff}
+.callbar .quote{background:var(--ink);color:#fff}
+@media(max-width:1020px){.svc-grid,.rev-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.gal-grid{grid-template-columns:repeat(2,1fr)}
+.nav-links{display:none}.nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;padding:1.2rem 4%;gap:1rem;border-bottom:1px solid var(--line);box-shadow:var(--sh)}
+.burger{display:block}.nav-phone{display:none}}
+@media(max-width:760px){.hero-grid,.owner-grid,.price-grid,.area-grid,.contact-grid{grid-template-columns:1fr}
+.hero-media .main img{height:360px}.fc-rating{left:12px;bottom:12px}
+.trust-grid{grid-template-columns:repeat(2,1fr)}.svc-grid,.rev-grid,.steps,.rules{grid-template-columns:1fr}
+.gal-grid{grid-template-columns:1fr 1fr}.gal-grid figure{height:190px}.gal-grid figure:first-child{grid-column:span 2;height:230px}
+.owner-photo img{height:400px}.callbar{display:flex}.nav .btn{display:none}section{padding:3.6rem 0}}
+</style></head><body>
+<div class="ribbon">Unofficial concept demo — prepared for <b>private presentation to the owner</b> of David's Auto Spa STL. Not the business&rsquo;s official website.</div>
+<header><div class="wrap nav">
+<a class="logo" href="#top" aria-label="David's Auto Spa STL home"><span class="logo-mark">D</span><span><b>David's Auto Spa STL</b><span>St. Louis, Missouri</span></span></a>
+<nav class="nav-links" id="navLinks"><a href="#services">Services</a><a href="#about">Why Us</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#area">Service Area</a><a href="#contact">Contact</a></nav>
+<div class="nav-cta"><a class="nav-phone" href="tel:+13144433109"><small>Call or text</small>(314) 443-3109</a>
+<a class="btn btn-a" href="#contact">Get a quote</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="pill"><span class="stars">★★★★★</span> 5.0 on Google · 178 reviews</span>
+<h1>We are not a car wash. <em>We are a spa for your car.</em></h1><p class="sub">Mobile ceramic coating, paint correction and premium detailing across St. Louis — professional-grade 5-year coating applied by hand, at your home or workplace, by the owners themselves.</p>
+<div class="hero-ctas"><a class="btn btn-a" href="tel:+13144433109">📞 Call or text — (314) 443-3109</a><a class="btn btn-g" href="#pricing">See packages &amp; pricing ↓</a></div>
+<ul class="hero-checks"><li>100% mobile — we come to you</li><li>5-year rated ceramic coating</li><li>Owners Ed &amp; David apply it</li></ul></div>
+<div class="hero-media"><figure class="main"><img src="https://www.davidsautospastl.com/__l5e/assets-v1/98f5d36d-9fbe-4d32-a98a-53d9cabbb77d/ferrari-garage.webp" alt="Red Ferrari photographed after care by David's Auto Spa in the St. Louis area" fetchpriority="high"></figure>
+<div class="float-card fc-rating"><span class="big">5.0</span><span><span class="stars">★★★★★</span><small>178 Google reviews<br>across the St. Louis metro</small></span></div>
+</div></div></section>
+<div class="trust"><div class="wrap"><div class="trust-grid"><div><b>5.0<i>★</i></b><span>Google · 178 reviews</span></div><div><b>5<i>-</i>year</b><span>Rated ceramic coating</span></div><div><b>$599</b><span>Ceramic packages from</span></div><div><b>Mobile</b><span>Home or workplace</span></div></div><div class="badges"><span>✨ Ceramic coating</span><span>🎨 Paint correction</span><span>🧽 Premium full detail</span><span>🚗 Luxury &amp; performance cars</span><span>🛥️ Boat detailing</span></div></div></div>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">What we do</span><h2>Ceramic, correction<br>&amp; premium detailing</h2></div><p class="lead">Every service begins with a thorough evaluation of your vehicle&rsquo;s condition — then a precision process, not a quick wash.</p></div>
+<div class="svc-grid"><article class="svc reveal"><div class="ph"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/f1d0d0e9-e494-470b-9a51-36552ba8d756/ferrari-at-work.webp" alt="David's Auto Spa specialist caring for a Ferrari on location"></div><div class="bd"><h3>Professional-Grade 5-Year Ceramic Coating</h3><p>Superior gloss, hydrophobic performance, and 5 years of defense against UV, contaminants and Missouri weather — applied by hand.</p><span class=from><small>Starting at</small> $599</span><a class="more" href="#contact">View packages →</a></div></article><article class="svc reveal"><div class="ph"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/e3a04f8d-991f-4971-bc20-f35f745baff4/jaguar-wash.webp" alt="White Jaguar F-Type receiving an exterior wash by David's Auto Spa"></div><div class="bd"><h3>Premium Full Detail</h3><p>Steam cleaning, clay bar decontamination and a 6-month ceramic spray sealant — interior and exterior, deeper than a basic wash.</p><span class=from><small>Starting at</small> $300</span><a class="more" href="#contact">Book a detail →</a></div></article><article class="svc reveal"><div class="ph"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/68dbf04a-9b98-4817-bcda-ce47b1a90fb8/corvette-wheel.webp" alt="Detail of a Chevrolet Corvette wheel and red brake caliper"></div><div class="bd"><h3>Paint Correction</h3><p>Restore paint to a near-showroom finish. Every correction is paired with a professional-grade 5-year ceramic coating to protect the work.</p><span class=from><small>Included with</small> coating packages</span><a class="more" href="#contact">Correct my paint →</a></div></article><article class="svc plain reveal"><div class="bd"><span class="ico">🚿</span><h3>Exterior Detailing</h3><p>Exterior services start at $115. &ldquo;Our work starts where a car wash ends&rdquo; — decontamination, correction and protection, in that order.</p><span class=from style=color:var(--acc2)><small>Exterior from</small> $115</span><a class="more" href="#contact">Start here →</a></div></article><article class="svc plain reveal"><div class="bd"><span class="ico">🛡️</span><h3>Maintenance Programs</h3><p>pH-neutral hand washing, contamination removal and coating inspection — keeping your coating performing through every St. Louis season.</p><a class="more" href="#contact">Maintain my coating →</a></div></article><article class="svc plain reveal"><div class="bd"><span class="ico">🛥️</span><h3>Boat Detailing &amp; Coating</h3><p>Have a boat? David&rsquo;s also details and ceramic-coats boats in the St. Louis area — same precision process, on the water side.</p><a class="more" href="#contact">Quote my boat →</a></div></article></div></div></section>
+<section class="owner" id="about"><div class="wrap owner-grid">
+<figure class="owner-photo reveal"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/d2f51c9c-ca8f-406a-82a7-207f3a4482c6/escalade-corvette.webp" alt="Cadillac Escalade and Chevrolet Corvette after a premium detail by David's Auto Spa">
+<figcaption><b>Ed &amp; David, co-owners</b><span>David's Auto Spa STL · St. Louis, MO</span></figcaption></figure>
+<div class="owner-copy reveal"><span class="eyebrow">Why vehicle owners trust us</span><h2>Not a volume detailer. A specialist.</h2>
+<p>David&rsquo;s Auto Spa is a <b>ceramic coating, paint correction and premium detailing specialist</b> — trained technicians, professional-grade products, and no consumer-grade shortcuts. From Porsche and BMW M to Corvette and Mercedes AMG, the team understands what soft clear coats and multi-layer finishes demand.</p>
+<p>Co-owners <b>Ed and David apply the work themselves</b> and come to you — reviewers call the mobile service &ldquo;a massive upside&rdquo; and say the team treats your vehicle like their own.</p><div class="rules"><div class="rule"><b>🔬 Condition-based approach</b><p>Every vehicle inspected under professional lighting before any recommendation.</p></div><div class="rule"><b>🧪 Professional-grade products</b><p>9H ceramic coatings and compounds trusted by specialists worldwide.</p></div><div class="rule"><b>🌦️ Built for Missouri</b><p>Protection against intense summer UV and winter road salts alike.</p></div><div class="rule"><b>🤝 Long-term relationships</b><p>Clients return for maintenance — the relationship outlasts the coating.</p></div></div>
+<p style="margin-top:1.8rem"><b style="font-size:1.2rem">&ldquo;You can tell they take pride in their craftsmanship.&rdquo;</b><span style="display:block;color:var(--mut);font-size:.92rem">— Google review, David&rsquo;s Auto Spa STL</span></p>
+</div></div></section>
+<section id="pricing"><div class="wrap">
+        <div class="sec-head reveal"><div><span class="eyebrow">Packages &amp; pricing</span><h2>Priced for the work,<br>the products, the results</h2></div><p class="lead">Pricing reflects a precision process: paint decontamination, surface correction, and protection applied by hand.</p></div>
+        <div class="price-grid"><div class="price-card reveal"><h3>Published starting prices</h3><p>Final quotes depend on vehicle size, paint condition and protection level — confirmed before you book.</p><div class="price-row"><span>5-Year Ceramic Coating<small>Professional-grade, applied by hand</small></span><b>from $599</b></div><div class="price-row"><span>Premium Full Detail<small>Steam, clay bar, 6-month ceramic sealant</small></span><b>from $300</b></div><div class="price-row"><span>Exterior Services<small>Where a car wash ends, we start</small></span><b>from $115</b></div><div class="price-row"><span>Paint Correction<small>Paired with coating packages</small></span><b>Included</b></div>
+        <div class="price-note">A 25% deposit secures your spot once you accept your quote; the balance is due on completion.</div></div>
+        <div class="reveal"><span class="eyebrow">How coating works</span><h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:.6rem 0 1.4rem">Protection,<br>done with intention</h2>
+        <div class="warranty"><div class="warr"><span class="n">1</span><div><h3>Preparation first</h3><p>A coating locks in the finish beneath it — so paint is inspected and corrected before anything is applied.</p></div></div><div class="warr"><span class="n">2</span><div><h3>5 years of defense</h3><p>Deeper gloss, reduced water spotting and lasting durability compared with waxes and sealants.</p></div></div><div class="warr"><span class="n">3</span><div><h3>Maintained properly</h3><p>Maintenance plans with pH-neutral hand washing keep the coating performing season after season.</p></div></div></div></div></div></div></section>
+<section class="process"><div class="wrap"><span class="eyebrow">How it works</span><h2>A simple, low-pressure process</h2>
+<p class="lead">No high-pressure sales. Just an honest recommendation tailored to your vehicle.</p><div class="steps"><div class="step reveal"><span class="num">01</span><h3>We review your request</h3><p>We look at your vehicle and the service you&rsquo;re considering.</p></div><div class="step reveal"><span class="num">02</span><h3>We text or call you</h3><p>Quick follow-up to answer questions and learn more about your paint.</p></div><div class="step reveal"><span class="num">03</span><h3>We recommend the best option</h3><p>An honest plan based on paint condition, goals and budget.</p></div><div class="step reveal"><span class="num">04</span><h3>We schedule your appointment</h3><p>Pick a date that works — we come to your home or workplace.</p></div></div></div></section>
+<section id="reviews"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">Real reviews</span><h2>What St. Louis<br>drivers say</h2></div><p class="lead">5.0 stars across 178 Google reviews from ceramic coating, paint correction and detailing clients.</p></div>
+<div class="rev-grid"><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;David and Ed did an outstanding job on my new 2027 Kia Telluride! … The full ceramic coating came out amazing and the value for the price is hard to beat… the fact these guys come to you is a massive upside.&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>2027 Kia Telluride · Manchester, MO</span></span><span class="src">Google</span></figcaption></figure><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;Really great work from the boys on my M2 Competition. Somehow the car has managed to stay clean even after a week of driving around. Their attention to detail really shows.&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>2020 BMW M2 Competition · Oakville, MO</span></span><span class="src">Google</span></figcaption></figure><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;Just had a ceramic coating put on my new Tesla! Wow it looks great. Dave &amp; Ed did a fantastic job.&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>2026 Tesla Model Y · Kirkwood, MO</span></span><span class="src">Google</span></figcaption></figure><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;Their work was exceptional from start to finish, incredibly responsive, professional, and the attention to detail was second to none.&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>Ceramic coating client</span></span><span class="src">Google</span></figcaption></figure><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;I'll absolutely be coming back for maintenance detailing down the road!&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>Manchester, MO</span></span><span class="src">Google</span></figcaption></figure><figure class="rev reveal"><span class="stars">★★★★★</span><blockquote>&ldquo;Looking forward to having them take care of my other cars!&rdquo;</blockquote><figcaption><span class="avatar">G</span><span><b>Google reviewer</b><span>Oakville, MO</span></span><span class="src">Google</span></figcaption></figure></div></div></section>
+<section class="gallery"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">Featured work</span><h2>Real cars. Real results.</h2></div><p class="lead">Every project is real work performed for vehicle owners throughout the St. Louis area.</p></div>
+<div class="gal-grid"><figure class="reveal"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/98f5d36d-9fbe-4d32-a98a-53d9cabbb77d/ferrari-garage.webp" alt="Red Ferrari after care by David's Auto Spa"><figcaption>Ferrari · after care in St. Louis</figcaption></figure><figure class="reveal"><img loading="lazy" src="https://www.davidsautospastl.com/assets/bmw-m2-comp-oakville-hukic-3-7TO28soo.webp" alt="BMW M2 Competition after detailing in Oakville, MO"><figcaption>2020 BMW M2 Competition · Oakville</figcaption></figure><figure class="reveal"><img loading="lazy" src="https://www.davidsautospastl.com/assets/tesla-model-y-kirkwood-mahoney-1-CPsWQH8C.webp" alt="Tesla Model Y after ceramic coating in Kirkwood, MO"><figcaption>2026 Tesla Model Y · Kirkwood</figcaption></figure><figure class="reveal"><img loading="lazy" src="https://www.davidsautospastl.com/assets/kia-telluride-manchester-3-DCHx79fK.webp" alt="Kia Telluride with full ceramic coating in Manchester, MO"><figcaption>2027 Kia Telluride · Manchester</figcaption></figure><figure class="reveal"><img loading="lazy" src="https://www.davidsautospastl.com/__l5e/assets-v1/e3a04f8d-991f-4971-bc20-f35f745baff4/jaguar-wash.webp" alt="White Jaguar F-Type receiving an exterior wash"><figcaption>Jaguar F-Type · exterior wash</figcaption></figure></div></div></section>
+<section id="area"><div class="wrap area-grid">
+<div class="reveal"><span class="eyebrow">Service area</span><h2>Mobile across<br>St. Louis</h2><p class="lead">100% mobile — David&rsquo;s comes to your home or workplace across St. Louis County, St. Charles County and the Metro East.</p>
+<div class="chips"><span class="home">📍 St. Louis, MO</span><span class="">Clayton</span><span class="">Ladue</span><span class="">Chesterfield</span><span class="">Creve Coeur</span><span class="">Kirkwood</span><span class="">Webster Groves</span><span class="">Ballwin</span><span class="">Town and Country</span><span class="">O'Fallon</span><span class="">Belleville, IL</span><span class="">Edwardsville, IL</span></div><p class="fine" style="margin-top:1.2rem">Don&rsquo;t see your city? Call or text <a href="tel:+13144433109" style="font-weight:800;color:var(--acc)">(314) 443-3109</a> — we likely still cover you.</p></div>
+<div class="faq reveal"><span class="eyebrow">Straight answers</span><h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:.6rem 0 1.4rem">Before you book</h2><details><summary>Are you really mobile?</summary><p>Yes — 100% mobile auto detailing and ceramic coating in St. Louis. We come to your home or workplace.</p></details><details><summary>How much is ceramic coating?</summary><p>Professional-grade 5-year ceramic coating packages start at $599. Your exact quote depends on vehicle size, paint condition and protection level.</p></details><details><summary>Do I need paint correction first?</summary><p>If inspection under professional lighting shows swirl marks, scratches or oxidation, we may recommend correction first — a coating locks in the finish beneath it.</p></details><details><summary>How do I book?</summary><p>Call or text (314) 443-3109, or send the form. Once you accept your quote, a 25% deposit secures your spot; the balance is due on completion.</p></details><details><summary>What are your hours?</summary><p>Monday–Saturday, 9 AM – 5 PM.</p></details></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+<div class="reveal"><span class="eyebrow">Get a custom quote</span><h2>Ready to protect<br>your investment?</h2><p class="lead">Tell us about your vehicle and what you&rsquo;d like to achieve — we&rsquo;ll reply with a personalized recommendation.</p>
+<ul class="contact-list"><li>📞 <span><b>Call or text:</b> <a href='tel:+13144433109'>(314) 443-3109</a></span></li><li>✉️ <span><b>Email:</b> <a href='mailto:info@davidsautospastl.com'>info@davidsautospastl.com</a></span></li><li>📍 <span><b>Service area:</b> St. Louis, MO and surrounding communities</span></li><li>🕖 <span><b>Hours:</b> Monday–Saturday, 9 AM – 5 PM</span></li><li>⭐ <span>5.0 on Google · 178 reviews · 24-hour response</span></li></ul></div>
+<div class="form-card reveal"><h3>Schedule my vehicle evaluation</h3><p>160+ five-star reviews · 24-hour response.</p>
+<form id="quoteForm">
+<div class="field"><label for="fName">Your name</label><input id="fName" type="text" placeholder="Jane Smith" autocomplete="name" required></div>
+<div class="field"><label for="fPhone">Phone number</label><input id="fPhone" type="tel" placeholder="Your best number" autocomplete="tel" required></div>
+<div class="field"><label for="fNeed">Service interested in</label><select id="fNeed"><option>Ceramic Coating</option><option>Graphene Coating</option><option>Paint Correction + Coating</option><option>Premium Full Detail</option><option>Marine (Boat / Jet Ski)</option><option>Other</option></select></div>
+<div class="field"><label for="fMsg">About your vehicle</label><textarea id="fMsg" rows="3" placeholder="Year, make, model, paint condition, where you're located…"></textarea></div>
+<button class="btn btn-a" type="submit">Get my quote →</button>
+<p class="form-note">Demo form — opens your email app addressed to Ed &amp; David. Prefer to talk? <a href="tel:+13144433109" style="font-weight:800;color:var(--acc)">Call (314) 443-3109</a>.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot-grid">
+<div><b>David's Auto Spa STL</b><br>Mobile ceramic coating, paint correction &amp;<br>premium detailing — St. Louis, Missouri.</div>
+<div><b>Contact</b><br><a href="tel:+13144433109">(314) 443-3109</a><br><a href="mailto:info@davidsautospastl.com">info@davidsautospastl.com</a><br>Serving St. Louis, MO &amp; surrounding communities</div>
+<div><b>Hours</b><br>Monday–Saturday<br>9 AM – 5 PM</div>
+<div><b>Quick links</b><br><a href="#services">Services</a> · <a href="#reviews">Reviews</a><br><a href="#contact">Get a quote</a></div>
+</div><p class="demo-note">Unofficial concept demo, prepared for private presentation to the owner only. Business details, ratings and reviews are drawn from the business&rsquo;s public listings and pages and its current website; this page is not the business&rsquo;s official website and will be removed or changed promptly if the owner objects.</p>
+</div></footer>
+<nav class="callbar" aria-label="Quick actions"><a class="call" href="tel:+13144433109">📞 Call or text now</a><a class="quote" href="#contact">Get a quote</a></nav>
+<script>
+(function(){
+var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+burger.addEventListener('click',function(){var o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
+links.addEventListener('click',function(e){if(e.target.tagName==='A'){links.classList.remove('open');burger.setAttribute('aria-expanded','false');}});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});}
+else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});}
+document.getElementById('quoteForm').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('fName').value.trim(),p=document.getElementById('fPhone').value.trim(),
+need=document.getElementById('fNeed').value,m=document.getElementById('fMsg').value.trim();
+var s=encodeURIComponent('Quote request — '+need);
+var body=encodeURIComponent('Hi Ed and David,\n\nName: '+n+'\nPhone: '+p+'\nService interested in: '+need+(m?'\n\nDetails: '+m:'')+'\n\nThanks!');
+window.location.href='mailto:info@davidsautospastl.com?subject='+s+'&body='+body;});
+})();
+</script></body></html>
